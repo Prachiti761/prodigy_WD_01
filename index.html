@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avengers: Infinity War - Book Tickets</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <div class="nav-left">
+                    <div class="logo">MOVIEFLEX</div>
+                    <div class="nav-links">
+                        <button onclick="scrollToSection('theatres')" class="nav-link">Theatres</button>
+                        <button onclick="scrollToSection('movies')" class="nav-link">Movies</button>
+                        <button onclick="scrollToSection('events')" class="nav-link">Events</button>
+                        <button onclick="scrollToSection('sports')" class="nav-link">Sports</button>
+                        <button onclick="scrollToSection('offers')" class="nav-link">Offers</button>
+                        <button onclick="scrollToSection('gift-cards')" class="nav-link">Gift Cards</button>
+                    </div>
+                </div>
+                <div class="user-profile">U</div>
+            </div>
+        </div>
+    </nav>
+
+            
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg">
+            <img src="8k-ultra-hd-avengers-infinity-war-5gfqlpcgecldx9mr.jpg" alt="Avengers Infinity War" class="hero-image">
+        </div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content">
+            <!-- Movie Poster -->
+            <div class="movie-poster">
+                <div class="poster-container">
+                    <img src="img/wp3850280-avengers-endgame-wallpapers.jpg" alt="Avengers Infinity War Poster" class="poster-image">
+                    <div class="poster-overlay"></div>
+                </div>
+            </div>
+
+            <!-- Movie Details -->
+            <div class="movie-details">
+                <h1 class="movie-title">AVENGERS</h1>
+                <h2 class="movie-subtitle">Infinity War</h2>
+
+                <div class="genre-tags">
+                    <span class="genre-tag">Adventure</span>
+                    <span class="genre-tag">Fantasy</span>
+                    <span class="genre-tag">Action</span>
+                </div>
+
+                <div class="movie-info">
+                    <div class="info-item">
+                        <span class="info-label">Release Date:</span>
+                        <p class="info-value">April 27, 2018</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Language:</span>
+                        <p class="info-value">English</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Runtime:</span>
+                        <p class="info-value">2h 29m</p>
+                    </div>
+                </div>
+
+                <p class="movie-description">
+                    The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos
+                    before his blitz of devastation and ruin puts an end to the universe.
+                </p>
+
+                <div class="want-to-see">
+                    <span class="heart-icon">❤️</span>
+                    <span class="percentage">94%</span>
+                    <span class="want-text">Want to See</span>
+                </div>
+
+                <div class="action-buttons">
+                    <button onclick="openTrailer()" class="btn btn-trailer">🎬 Watch Trailer</button>
+                    <button onclick="scrollToSection('booking')" class="btn btn-booking">🎫 Book Tickets</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Theatres Section -->
+    <section id="theatres" class="section theatres-section">
+        <div class="container">
+            <h2 class="section-title blue-gradient">Premium Theatres</h2>
+            <div class="theatres-grid">
+                <div class="theatre-card">
+                    <h3 class="theatre-name">IMAX Theatre</h3>
+                    <p class="theatre-location">Downtown Plaza</p>
+                    <div class="theatre-features">
+                        <span class="feature-tag">IMAX</span>
+                        <span class="feature-tag">4K</span>
+                        <span class="feature-tag">Dolby Atmos</span>
+                    </div>
+                </div>
+                <div class="theatre-card">
+                    <h3 class="theatre-name">Cineplex Deluxe</h3>
+                    <p class="theatre-location">Mall Center</p>
+                    <div class="theatre-features">
+                        <span class="feature-tag">Recliner Seats</span>
+                        <span class="feature-tag">3D</span>
+                        <span class="feature-tag">Premium Sound</span>
+                    </div>
+                </div>
+                <div class="theatre-card">
+                    <h3 class="theatre-name">Marvel Cinema</h3>
+                    <p class="theatre-location">Hero Square</p>
+                    <div class="theatre-features">
+                        <span class="feature-tag">VIP Lounge</span>
+                        <span class="feature-tag">4DX</span>
+                        <span class="feature-tag">Laser Projection</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movies Section -->
+    <section id="movies" class="section movies-section">
+        <div class="container">
+            <h2 class="section-title red-gradient">Now Showing</h2>
+            <div class="movies-grid">
+                <div class="movie-card">
+                    <div class="movie-poster-container">
+                        <img src="img/multiple-iron-man-full-hd-v8eichlp41corr3x.jpg    " alt="Avengers: Endgame" class="movie-poster-img">
+                        <div class="movie-overlay">
+                            <div class="movie-info-overlay">
+                                <h3 class="movie-title-overlay">Avengers: Endgame</h3>
+                                <button class="btn btn-small">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="movie-poster-container">
+                        <img src="img/spider-man-no-way-home-poster-5ss50nrv7yw0o9r4.jpg" alt="Spider-Man: No Way Home" class="movie-poster-img">
+                        <div class="movie-overlay">
+                            <div class="movie-info-overlay">
+                                <h3 class="movie-title-overlay">Spider-Man: No Way Home</h3>
+                                <button class="btn btn-small">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="movie-poster-container">
+                        <img src="img/doctor-strange-side-view-7h9gccz1yvybn9qd.jpg" alt="Doctor Strange" class="movie-poster-img">
+                        <div class="movie-overlay">
+                            <div class="movie-info-overlay">
+                                <h3 class="movie-title-overlay">Doctor Strange</h3>
+                                <button class="btn btn-small">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="movie-poster-container">
+                        <img src="img/black-panther-hero-lsexvupvmx0ykr0k.jpg" alt="Black Panther" class="movie-poster-img">
+                        <div class="movie-overlay">
+                            <div class="movie-info-overlay">
+                                <h3 class="movie-title-overlay">Black Panther</h3>
+                                <button class="btn btn-small">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="section events-section">
+        <div class="container">
+            <h2 class="section-title purple-gradient">Special Events</h2>
+            <div class="events-grid">
+                <div class="event-card">
+                    <h3 class="event-title">Marvel Marathon Night</h3>
+                    <p class="event-date">Dec 15, 2024</p>
+                    <p class="event-description">Watch all Marvel movies in one epic night!</p>
+                </div>
+                <div class="event-card">
+                    <h3 class="event-title">Meet & Greet with Cast</h3>
+                    <p class="event-date">Dec 20, 2024</p>
+                    <p class="event-description">Exclusive meet and greet with Marvel stars</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Section -->
+    <section id="sports" class="section sports-section">
+        <div class="container">
+            <h2 class="section-title green-gradient">Sports Events</h2>
+            <div class="sports-grid">
+                <div class="sport-card">
+                    <h3 class="sport-title">NBA Finals</h3>
+                    <p class="sport-description">Live screening available</p>
+                </div>
+                <div class="sport-card">
+                    <h3 class="sport-title">World Cup</h3>
+                    <p class="sport-description">Live screening available</p>
+                </div>
+                <div class="sport-card">
+                    <h3 class="sport-title">Super Bowl</h3>
+                    <p class="sport-description">Live screening available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section id="offers" class="section offers-section">
+        <div class="container">
+            <h2 class="section-title yellow-gradient">Special Offers</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <h3 class="offer-title">50% OFF on Weekdays</h3>
+                    <p class="offer-code">Code: WEEK50</p>
+                    <p class="offer-description">Valid Monday to Thursday</p>
+                </div>
+                <div class="offer-card">
+                    <h3 class="offer-title">Buy 2 Get 1 Free</h3>
+                    <p class="offer-code">Code: TRIO</p>
+                    <p class="offer-description">Valid on all shows</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift Cards Section -->
+    <section id="gift-cards" class="section gift-cards-section">
+        <div class="container">
+            <h2 class="section-title pink-gradient">Gift Cards</h2>
+            <div class="gift-card-container">
+                <div class="gift-card">
+                    <h3 class="gift-card-title">Perfect Gift for Movie Lovers</h3>
+                    <p class="gift-card-description">Available in denominations of $25, $50, $100</p>
+                    <button class="btn btn-gift-card">Buy Gift Card</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="section booking-section">
+        <div class="container">
+            <h2 class="section-title blue-gradient">Book Your Tickets</h2>
+            <div class="booking-form-container">
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="tickets">Number of Tickets</label>
+                            <select id="tickets" name="tickets">
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                                <option value="6">6</option>
+                                <option value="7">7</option>
+                                <option value="8">8</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="showtime">Showtime</label>
+                            <select id="showtime" name="showtime" required>
+                                <option value="">Select Time</option>
+                                <option value="10:00 AM">10:00 AM</option>
+                                <option value="1:00 PM">1:00 PM</option>
+                                <option value="4:00 PM">4:00 PM</option>
+                                <option value="7:00 PM">7:00 PM</option>
+                                <option value="10:00 PM">10:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-book-now">🎫 Book Now - $<span id="totalPrice">15</span></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trailer Modal -->
+    <div id="trailerModal" class="modal">
+        <div class="modal-content">
+            <button onclick="closeTrailer()" class="modal-close">✕</button>
+            <iframe id="trailerVideo" src="https://www.youtube.com/watch?v=6ZfuNTqbHE8" title="Avengers Infinity War Trailer" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">MOVIEFLEX</div>
+                <p class="footer-text">© 2025 Movieflex . All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
